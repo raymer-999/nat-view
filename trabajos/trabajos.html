@@ -15,10 +15,10 @@
   <script>addEventListener('unhandledrejection', (e) => { if (/^Transition was (aborted|skipped)/.test(e.reason?.message)) e.preventDefault(); });</script>
 
   <link rel="preload" as="image" href="/nat-view/fotos/camara-exterior-720.webp" imagesrcset="/nat-view/fotos/camara-exterior-600.webp 600w, /nat-view/fotos/camara-exterior-720.webp 720w, /nat-view/fotos/camara-exterior-1200.webp 1085w" imagesizes="(max-width: 560px) 90vw, 33vw" fetchpriority="high">
-  <script type="module" crossorigin src="/nat-view/assets/trabajos-CpSZ7eOo.js"></script>
-  <link rel="modulepreload" crossorigin href="/nat-view/assets/nucleo-B7Vpu4kg.js">
-  <link rel="stylesheet" crossorigin href="/nat-view/assets/nucleo-B3mNYLbZ.css">
-  <link rel="stylesheet" crossorigin href="/nat-view/assets/trabajos-B7QQEwX-.css">
+  <script type="module" crossorigin src="/nat-view/assets/trabajos-B7fCJGny.js"></script>
+  <link rel="modulepreload" crossorigin href="/nat-view/assets/nucleo-OUhxJquG.js">
+  <link rel="stylesheet" crossorigin href="/nat-view/assets/nucleo-CKf9Peb1.css">
+  <link rel="stylesheet" crossorigin href="/nat-view/assets/trabajos-BL_-EO35.css">
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -58,6 +58,7 @@
   <symbol id="i-alarma" viewBox="0 0 24 24"><path d="M6 17v-5a6 6 0 0 1 12 0v5M4 17h16v3.5H4zM12 3V1.8M4.8 6 3.7 5M19.2 6l1.1-1M12 10.5v3"/></symbol>
   <symbol id="i-red" viewBox="0 0 24 24"><path d="M9 3.5h6v5H9zM3 15.5h6v5H3zM15 15.5h6v5h-6zM12 8.5V12M6 15.5V12h12v3.5"/></symbol>
   <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3 9.5a13 13 0 0 1 18 0M6.2 13a8.3 8.3 0 0 1 11.6 0M9.3 16.3a3.9 3.9 0 0 1 5.4 0"/><circle cx="12" cy="19.3" r=".7"/></symbol>
+  <symbol id="i-antena" viewBox="0 0 24 24"><path d="M4.3 5.2 12 3l4 9.6-7.7 2.2zM10.8 14v6.5M7 20.5h7.6M17.6 4.2a6.5 6.5 0 0 1 3 4.6M17.3 8a3 3 0 0 1 .9 2"/></symbol>
   <symbol id="i-fibra" viewBox="0 0 24 24"><path d="M3 17c6 0 5-10 10-10M3 12c4.5 0 4-7.5 9-8M3 21c8 0 7-11 11-11"/><circle cx="15.2" cy="4" r="1.7"/><circle cx="16.5" cy="7" r="1.7"/><circle cx="17" cy="10.5" r="1.7"/></symbol>
   <symbol id="i-huella" viewBox="0 0 24 24"><path d="M6 8.5a7 7 0 0 1 12.8 3.2c0 2.5-.2 4.5-.8 6.3M5 12.5c.1 2-.2 3.5-1 5M8.3 19.5c.9-2.2 1.2-4.7 1.2-7.3a2.7 2.7 0 0 1 5.4 0c0 3-.4 5.7-1.3 8.3M12.2 12.2c0 3-.4 5.7-1.5 8.3"/></symbol>
   <symbol id="i-portero" viewBox="0 0 24 24"><path d="M6 3h12v18H6z"/><circle cx="12" cy="8.2" r="2.3"/><path d="M9 13.5h6M9 16h6"/><circle cx="12" cy="18.7" r=".4"/></symbol>
@@ -106,7 +107,7 @@
       <ul class="menu-lista" id="menu-lista">
         <li><a href="/nat-view/inicio/inicio.html"><svg class="ico" aria-hidden="true"><use href="#i-casa"/></svg><span>Inicio</span></a></li>
         <li><a href="/nat-view/nosotros/nosotros.html"><svg class="ico" aria-hidden="true"><use href="#i-personas"/></svg><span>Acerca de nosotros</span></a></li>
-        <li class="menu-grupo"><a href="/nat-view/servicios/servicios.html"><svg class="ico" aria-hidden="true"><use href="#i-capas"/></svg><span>Servicios</span></a><button type="button" class="menu-mas" id="menu-mas" aria-expanded="false" aria-controls="mega" aria-label="Ver los diez servicios"><svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+        <li class="menu-grupo"><a href="/nat-view/servicios/servicios.html"><svg class="ico" aria-hidden="true"><use href="#i-capas"/></svg><span>Servicios</span></a><button type="button" class="menu-mas" id="menu-mas" aria-expanded="false" aria-controls="mega" aria-label="Ver los once servicios"><svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg></button>
           <div class="mega" id="mega">
             <div class="mega-rejilla">
               <div><p class="mega-titulo">Seguridad</p>
@@ -116,7 +117,8 @@
               <div><p class="mega-titulo">Redes</p>
                 <a href="/nat-view/servicios/servicios.html#wifi"><svg class="ico" aria-hidden="true"><use href="#i-wifi"/></svg><span><strong>Wi-Fi para locales</strong><small>Cobertura medida en el sitio</small></span></a>
                 <a href="/nat-view/servicios/servicios.html#cableado"><svg class="ico" aria-hidden="true"><use href="#i-red"/></svg><span><strong>Cableado estructurado</strong><small>Ordenado y etiquetado</small></span></a>
-                <a href="/nat-view/servicios/servicios.html#fibra"><svg class="ico" aria-hidden="true"><use href="#i-fibra"/></svg><span><strong>Fibra óptica y enlaces</strong><small>Entre edificios o sucursales</small></span></a></div>
+                <a href="/nat-view/servicios/servicios.html#fibra"><svg class="ico" aria-hidden="true"><use href="#i-fibra"/></svg><span><strong>Fibra óptica y enlaces</strong><small>Entre edificios o sucursales</small></span></a>
+                <a href="/nat-view/servicios/servicios.html#starlink"><svg class="ico" aria-hidden="true"><use href="#i-antena"/></svg><span><strong>Antenas Starlink</strong><small>Internet por satélite</small></span></a></div>
               <div><p class="mega-titulo">Acceso</p>
                 <a href="/nat-view/servicios/servicios.html#acceso"><svg class="ico" aria-hidden="true"><use href="#i-huella"/></svg><span><strong>Control biométrico</strong><small>Huella, tarjeta o código</small></span></a>
                 <a href="/nat-view/servicios/servicios.html#videoportero"><svg class="ico" aria-hidden="true"><use href="#i-portero"/></svg><span><strong>Videoportero y cerraduras</strong><small>Ves quién toca antes de abrir</small></span></a></div>
@@ -135,7 +137,7 @@
         <a class="boton boton-oscuro" href="/nat-view/contacto/contacto.html?agendar=1#formulario"><svg class="ico" aria-hidden="true"><use href="#i-calendario"/></svg>Agendar cita</a>
       </div>
       <div class="menu-contacto">
-        <p class="estado" data-estado><i></i><span>Lunes a domingo, 8:00&nbsp;a.&nbsp;m. a 9:00&nbsp;p.&nbsp;m.</span></p>
+        <p class="estado" data-estado><i></i><span class="estado-texto"><strong>Lunes a domingo</strong> <span>8:00&nbsp;a.&nbsp;m. a 9:00&nbsp;p.&nbsp;m.</span></span></p>
         <a href="https://wa.me/message/5YEOQ3MMCHPYJ1" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</a><a href="tel:+18294706794"><svg class="ico" aria-hidden="true"><use href="#i-telefono"/></svg>Llamar</a><a href="mailto:natviewer@gmail.com"><svg class="ico" aria-hidden="true"><use href="#i-correo"/></svg>Correo</a>
       </div>
     </nav>
@@ -176,13 +178,13 @@
       <div class="pie-marca">
         <img src="/nat-view/marca/logo-sobre-oscuro.svg" alt="Nat-View" width="622" height="394" loading="lazy">
         <p>Videovigilancia, ciberseguridad, control de acceso y redes para hogares y empresas en República Dominicana.</p>
-        <p class="estado" data-estado><i></i><span>Lunes a domingo, 8:00&nbsp;a.&nbsp;m. a 9:00&nbsp;p.&nbsp;m.</span></p>
+        <p class="estado" data-estado><i></i><span class="estado-texto"><strong>Lunes a domingo</strong> <span>8:00&nbsp;a.&nbsp;m. a 9:00&nbsp;p.&nbsp;m.</span></span><span class="estado-dia" aria-hidden="true"><b></b><span>8:00&nbsp;a.&nbsp;m.</span><span>9:00&nbsp;p.&nbsp;m.</span></span></p>
       </div>
       <nav aria-label="Secciones"><h3>Secciones</h3>
         <a href="/nat-view/inicio/inicio.html"><svg class="ico" aria-hidden="true"><use href="#i-casa"/></svg>Inicio</a><a href="/nat-view/nosotros/nosotros.html"><svg class="ico" aria-hidden="true"><use href="#i-personas"/></svg>Acerca de nosotros</a><a href="/nat-view/servicios/servicios.html"><svg class="ico" aria-hidden="true"><use href="#i-capas"/></svg>Servicios</a><a href="/nat-view/trabajos/trabajos.html"><svg class="ico" aria-hidden="true"><use href="#i-foto"/></svg>Trabajos</a><a href="/nat-view/contacto/contacto.html"><svg class="ico" aria-hidden="true"><use href="#i-mensaje"/></svg>Contacto</a>
       </nav>
       <nav class="pie-servicios" aria-label="Servicios"><h3>Servicios</h3>
-        <a href="/nat-view/servicios/servicios.html#camaras"><svg class="ico" aria-hidden="true"><use href="#i-camara"/></svg>Cámaras de seguridad</a><a href="/nat-view/servicios/servicios.html#monitoreo"><svg class="ico" aria-hidden="true"><use href="#i-celular"/></svg>Monitoreo desde el celular</a><a href="/nat-view/servicios/servicios.html#alarmas"><svg class="ico" aria-hidden="true"><use href="#i-alarma"/></svg>Alarmas y sensores</a><a href="/nat-view/servicios/servicios.html#wifi"><svg class="ico" aria-hidden="true"><use href="#i-wifi"/></svg>Redes y Wi-Fi</a><a href="/nat-view/servicios/servicios.html#cableado"><svg class="ico" aria-hidden="true"><use href="#i-red"/></svg>Cableado estructurado</a><a href="/nat-view/servicios/servicios.html#fibra"><svg class="ico" aria-hidden="true"><use href="#i-fibra"/></svg>Fibra óptica y enlaces</a><a href="/nat-view/servicios/servicios.html#acceso"><svg class="ico" aria-hidden="true"><use href="#i-huella"/></svg>Control de acceso</a><a href="/nat-view/servicios/servicios.html#videoportero"><svg class="ico" aria-hidden="true"><use href="#i-portero"/></svg>Videoportero y cerraduras</a><a href="/nat-view/servicios/servicios.html#mantenimiento"><svg class="ico" aria-hidden="true"><use href="#i-herramienta"/></svg>Mantenimiento de equipos</a><a href="/nat-view/servicios/servicios.html#ciberproteccion"><svg class="ico" aria-hidden="true"><use href="#i-escudo"/></svg>Ciberprotección y respaldo</a>
+        <a href="/nat-view/servicios/servicios.html#camaras"><svg class="ico" aria-hidden="true"><use href="#i-camara"/></svg>Cámaras de seguridad</a><a href="/nat-view/servicios/servicios.html#monitoreo"><svg class="ico" aria-hidden="true"><use href="#i-celular"/></svg>Monitoreo desde el celular</a><a href="/nat-view/servicios/servicios.html#alarmas"><svg class="ico" aria-hidden="true"><use href="#i-alarma"/></svg>Alarmas y sensores</a><a href="/nat-view/servicios/servicios.html#wifi"><svg class="ico" aria-hidden="true"><use href="#i-wifi"/></svg>Redes y Wi-Fi</a><a href="/nat-view/servicios/servicios.html#cableado"><svg class="ico" aria-hidden="true"><use href="#i-red"/></svg>Cableado estructurado</a><a href="/nat-view/servicios/servicios.html#fibra"><svg class="ico" aria-hidden="true"><use href="#i-fibra"/></svg>Fibra óptica y enlaces</a><a href="/nat-view/servicios/servicios.html#starlink"><svg class="ico" aria-hidden="true"><use href="#i-antena"/></svg>Antenas Starlink</a><a href="/nat-view/servicios/servicios.html#acceso"><svg class="ico" aria-hidden="true"><use href="#i-huella"/></svg>Control de acceso</a><a href="/nat-view/servicios/servicios.html#videoportero"><svg class="ico" aria-hidden="true"><use href="#i-portero"/></svg>Videoportero y cerraduras</a><a href="/nat-view/servicios/servicios.html#mantenimiento"><svg class="ico" aria-hidden="true"><use href="#i-herramienta"/></svg>Mantenimiento de equipos</a><a href="/nat-view/servicios/servicios.html#ciberproteccion"><svg class="ico" aria-hidden="true"><use href="#i-escudo"/></svg>Ciberprotección y respaldo</a>
       </nav>
       <div class="pie-lugar"><h3>Dónde y cuándo</h3>
         <address><svg class="ico" aria-hidden="true"><use href="#i-lugar"/></svg><span>Avenida Río Haina número 35, Bajos de Haina, San Cristóbal</span></address>
@@ -192,7 +194,7 @@
     </div>
   </div>
   <div class="pie-letras" id="pie-letras" aria-hidden="true"><span>Nat-View</span></div>
-  <div class="caja pie-final"><p>&copy; <span data-anio>2026</span> Nat-View. Todos los derechos reservados.</p><a href="#cabecera">Volver arriba <svg class="ico" aria-hidden="true"><use href="#i-subir"/></svg></a></div>
+  <div class="caja pie-final"><p>&copy; <span data-anio>2026</span> Nat-View. Todos los derechos reservados.</p><a href="#contenido" id="volver-arriba">Volver arriba <svg class="ico" aria-hidden="true"><use href="#i-subir"/></svg></a></div>
 </footer>
 <a class="wa-flotante" href="https://wa.me/message/5YEOQ3MMCHPYJ1" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg><span>WhatsApp</span></a>
 <nav class="dock" id="dock" aria-label="Contacto rápido"><a href="https://wa.me/message/5YEOQ3MMCHPYJ1" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg></a><a href="tel:+18294706794" aria-label="Llamar al 829-470-6794"><svg class="ico" aria-hidden="true"><use href="#i-telefono"/></svg></a><a href="/nat-view/inicio/inicio.html#cotizador"><svg class="ico" aria-hidden="true"><use href="#i-documento"/></svg>Solicitar cotización</a></nav>
