@@ -1,4 +1,4 @@
-import{a as e,d as t,f as n,n as r,t as i}from"./nucleo-OUhxJquG.js";var a=`#version 300 es
+import{a as e,d as t,f as n,n as r,t as i}from"./nucleo-DDOWlc06.js";var a=`#version 300 es
 in vec2 a; uniform vec2 tam, pant, mira; uniform float off, paso, R, D; out vec2 v;
 void main() { float t = (off * paso + a.x * tam.x) / R; float z = D - R * (1. - cos(t)); v = a; gl_Position = vec4((D * (vec2(R * sin(t), a.y * tam.y) - mira) + mira * z) / pant, 0., z); }`,o=`#version 300 es
 precision highp float; in vec2 v; uniform sampler2D foto; uniform vec2 tam; uniform vec4 uv; uniform float luz, radio; out vec4 c;
